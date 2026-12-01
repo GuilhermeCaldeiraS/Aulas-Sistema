@@ -29,6 +29,7 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frm_Sql));
             this.lbl_instalação = new System.Windows.Forms.Label();
             this.lbl_telefone = new System.Windows.Forms.Label();
             this.lbl_notificação = new System.Windows.Forms.Label();
@@ -139,6 +140,7 @@
             // 
             // notifyIcon1
             // 
+            this.notifyIcon1.Icon = ((System.Drawing.Icon)(resources.GetObject("notifyIcon1.Icon")));
             this.notifyIcon1.Text = "notifyIcon1";
             this.notifyIcon1.Visible = true;
             // 
@@ -160,6 +162,7 @@
             this.Controls.Add(this.lbl_instalação);
             this.Name = "frm_Sql";
             this.Text = "Projeto MySql";
+            this.Load += new System.EventHandler(this.frm_Sql_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 

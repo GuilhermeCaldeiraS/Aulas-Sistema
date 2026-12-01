@@ -22,6 +22,11 @@ namespace Projeto_My_SQL
             notifyIcon1.ShowBalloonTip(10, "Notificação", txt_mensagem.Text, ToolTipIcon.Warning);
             txt_mensagem.Clear(); //Comando para resposta do Notificação
         }
+
+        private void frm_Sql_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 
     }
