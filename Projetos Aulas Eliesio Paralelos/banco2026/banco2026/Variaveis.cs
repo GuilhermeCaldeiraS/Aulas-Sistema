@@ -1,0 +1,14 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace banco2026
+{
+   public class Variaveis
+    {
+        public static int id;
+        public static string nome;
+    }
+}
